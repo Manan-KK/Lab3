@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" aria-labelledby="title desc" role="img">
+  <title id="title">MK Monogram Logo</title>
+  <desc id="desc">A simple purple monogram: an M shaped like mountains with a lowercase k nestled between the two peaks.</desc>
+  <defs>
+    <style>
+      .m {
+        fill: none;
+        stroke: #7b3fe4;
+        stroke-width: 12;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .k {
+        fill: none;
+        stroke: #7b3fe4;
+        stroke-width: 12;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Centering group with padding -->
+  <g transform="translate(20,20)">
+    <!-- Stylized mountain 'M' using smooth curves (two peaks) -->
+    <path class="m" d="M 0 150
+                        Q 35 60 70 60
+                        Q 95 60 110 100
+                        Q 125 60 150 60
+                        Q 185 60 200 150"/>
+
+    <!-- Lowercase 'k' placed in the valley between the two curves -->
+    <!-- Vertical stem -->
+    <path class="k" d="M 110 70 L 110 150"/>
+    <!-- Upper arm -->
+    <path class="k" d="M 110 105 L 140 80"/>
+    <!-- Lower arm -->
+    <path class="k" d="M 110 105 L 142 132"/>
+  </g>
+</svg>
+

@@ -1,0 +1,29 @@
+/* Shared local tweaks for consistent image cropping and layout */
+
+/* Hobbies card images: uniform height with cover crop */
+.hobby-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .hobby-card-img { height: 200px; }
+}
+
+/* Projects thumbnails inside accordion */
+.project-thumb {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: .375rem; /* ~rounded */
+  box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075);
+}
+
+/* About avatar: fixed square, circular via Bootstrap class */
+.about-avatar {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
